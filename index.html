@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Getting Started with MathML Notation in HTML</title>
+  <style>
+    math.box {
+      background: #EEE;
+      padding: 1rem;
+      border-radius: 1rem;
+      box-shadow: .2rem .2rem .5rem rgba(0, 0, 0, .3);
+      font-size: 2rem;
+    }
+
+    mn {
+      padding: 0.1rem;
+    }
+  </style>
+</head>
+
+<body>
+  <hgroup>
+    <h1>Math Tools Practice</h1>
+    <p>The math tag allows us to write math formulas in native html</p>
+  </hgroup>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/MathML/Tutorials/For_beginners/Getting_started" target="_blank"
+    rel="noopener noreferrer">MDN Course</a>
+
+
+  <h2>The <code>&lt;math&gt;</code> tag</h2>
+  <p>
+    The parent container for all this is the <code>&lt;math&gt;</code> tag. It has the <code>display</code> attribute
+    that controls whether its inline or block. The default is inline.
+  </p>
+
+  <p>And here's the inline
+    (<math>
+      <mn>1</mn>
+      <mo>+</mo>
+      <mn>2</mn>
+      <mo>=</mo>
+      <mn>3</mn>
+    </math>
+    version
+  </p>
+
+  <p>And here's the block
+    <math display="block">
+      <mn>1</mn>
+      <mo>+</mo>
+      <mn>2</mn>
+      <mo>=</mo>
+      <mn>3</mn>
+    </math>
+    version
+  </p>
+
+  <p>
+    The <code>mn</code> is for "Math Number" and the <code>mo</code> stands for "Math Operator" and it ensures that
+    accessibility
+  </p>
+
+  <h2>Fractions</h2>
+  <p>The math fractions, + the first child is numerator and the second child is the denominator</p>
+  <!-- <math display="block"> -->
+  <math>
+    <mfrac>
+      <mn>1</mn>
+      <mn>3</mn>
+    </mfrac>
+  </math>
+  <p>
+    Of course you can inline fraction as well,
+    <math>
+      <mfrac>
+        <mn>1</mn>
+        <mn>3</mn>
+      </mfrac>
+    </math>
+    just like this.
+  </p>
+
+  <h2>mrow</h2>
+  <p>
+    The <code>mrow</code> is a container that allows us to easily group things together, like <math>
+      <mn>1</mn>
+      <mo>+</mo>
+      <mn>2</mn>
+    </math>
+    in the numerator.
+  </p>
+
+  <math>
+    <mfrac>
+      <mrow>
+        <mn>1</mn>
+        <mo>+</mo>
+        <mn>2</mn>
+      </mrow>
+      <mn>3</mn>
+    </mfrac>
+  </math>
+
+
+  <h2>Practice</h2>
+
+  <math class="box">
+    <mrow>
+      <mfrac linethickness="2">
+        <mfrac>
+          <mn>12</mn>
+          <mn>3</mn>
+        </mfrac>
+        <mfrac>
+          <mn>1</mn>
+          <mn>5</mn>
+        </mfrac>
+      </mfrac>
+    </mrow>
+    <mo>×</mo>
+    <mrow>
+      <mfrac linethickness="2">
+        <mfrac>
+          <mn>5</mn>
+          <mn>1</mn>
+        </mfrac>
+        <mfrac>
+          <mn>5</mn>
+          <mn>1</mn>
+        </mfrac>
+      </mfrac>
+    </mrow>
+    <mo>=</mo>
+    <mrow>
+      <mfrac linethickness="2">
+        <mrow>
+
+          <mfrac>
+            <mn>12</mn>
+            <mn>3</mn>
+          </mfrac>
+          <mo>×</mo>
+          <mfrac>
+            <mn>5</mn>
+            <mn>1</mn>
+          </mfrac>
+        </mrow>
+        <mfrac>
+          <mn>5</mn>
+          <mn>5</mn>
+        </mfrac>
+      </mfrac>
+    </mrow>
+    <mo>=</mo>
+    <mrow>
+      <mfrac linethickness="2">
+        <mrow>
+
+          <mfrac>
+            <mn>12</mn>
+            <mn>3</mn>
+          </mfrac>
+          <mo>×</mo>
+          <mfrac>
+            <mn>5</mn>
+            <mn>1</mn>
+          </mfrac>
+        </mrow>
+        <mn>1</mn>
+      </mfrac>
+    </mrow>
+    <mo>=</mo>
+    <mfrac>
+      <mn>12</mn>
+      <mn>3</mn>
+    </mfrac>
+    <mo>×</mo>
+    <mfrac>
+      <mn>5</mn>
+      <mn>1</mn>
+    </mfrac>
+  </math>
+
+  <p>Quadratic Formula</p>
+  <math class="box">
+    <mi>x</mi>
+    <mo>=</mo>
+    <mfrac>
+      <mrow>
+        <mrow>
+          <mo>-</mo>
+          <mi>b</mi>
+        </mrow>
+        <mo>±</mo>
+        <msqrt>
+          <msup>
+            <mi>b</mi>
+            <mn>2</mn>
+          </msup>
+          <mo>-</mo>
+          <mn>4</mn>
+          <mi>a</mi>
+          <mi>c</mi>
+        </msqrt>
+      </mrow>
+      <mrow>
+        <mn>2</mn>
+        <mi>a</mi>
+      </mrow>
+    </mfrac>
+  </math>
+
+  <p>More</p>
+  <math display="block" style="width: fit-content" class="box">
+    <munderover>
+      <mo>∑</mo>
+      <mrow>
+        <mi>n</mi>
+        <mo>=</mo>
+        <mn>1</mn>
+      </mrow>
+      <mrow>
+        <mo>+</mo>
+        <mn>∞</mn>
+      </mrow>
+    </munderover>
+  </math>
+
+  <div>
+    <form id="quadratic-form">
+      <label>a:
+        <input type="number" name="a" value="1">
+      </label>
+
+      <label>b:
+        <input type="number" name="b" value="1">
+      </label>
+
+      <label>c:
+        <input type="number" name="c" value="0">
+      </label>
+    </form>
+    <math id="raw-quadratic" class="box"></math>
+    <p>Discriminant: <span id="discriminant"></span></p>
+    <p>Here's the final result</p>
+    <math id="final-quadratic" class="box"></math>
+  </div>
+
+  <div>
+    <script id="fractions-script" type="module" src="./fractions.js"></script>
+  </div>
+</body>
+
+</html>
